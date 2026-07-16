@@ -1,0 +1,13 @@
+{
+  "name": "jones-automation-exercise",
+  "version": "1.0.0",
+  "description": "Playwright automation for Jones Automation exercise (test.netlify.app contact form)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "codegen": "playwright codegen https://test.netlify.app/"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0"
+  }
+}
